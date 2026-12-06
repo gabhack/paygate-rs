@@ -1,0 +1,33 @@
+{
+  "name": "gabhack/paygate-laravel",
+  "description": "Small Laravel bridge and webhook signature verifier for paygate-rs.",
+  "type": "library",
+  "license": "MIT",
+  "require": {
+    "php": "^8.2"
+  },
+  "require-dev": {
+    "illuminate/http": "^11.0|^12.0",
+    "illuminate/support": "^11.0|^12.0"
+  },
+  "suggest": {
+    "illuminate/http": "Required (^11.0|^12.0) for the default Laravel Http facade transport and webhook middleware.",
+    "illuminate/support": "Required (^11.0|^12.0) for PaygateServiceProvider auto-discovery."
+  },
+  "autoload": {
+    "psr-4": {
+      "Paygate\\Bridge\\": "src/"
+    }
+  },
+  "scripts": {
+    "test": "php tests/run.php"
+  },
+  "extra": {
+    "laravel": {
+      "providers": [
+        "Paygate\\Bridge\\PaygateServiceProvider"
+      ]
+    }
+  },
+  "minimum-stability": "stable"
+}
